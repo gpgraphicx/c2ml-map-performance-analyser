@@ -1,0 +1,32 @@
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Authors>WrapWorkX</Authors>
+    <Company>WrapWorkX</Company>
+    <Product>C2ML Map Performance Analyser</Product>
+    <Copyright>Copyright (c) 2026 WrapWorkX</Copyright>
+    <RepositoryType>git</RepositoryType>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+
+    <!--
+      Auto-discover CarX Drift Racing Online 2 installation.
+      Contributors can override by setting the CARX2_DIR environment variable or passing
+      /p:CarX2Dir="D:\SteamLibrary\steamapps\common\CarX Drift Racing Online 2"
+    -->
+    <CarX2Dir Condition="'$(CarX2Dir)' == '' and '$(CARX2_DIR)' != ''">$(CARX2_DIR)</CarX2Dir>
+    <CarX2Dir Condition="'$(CarX2Dir)' == '' and Exists('C:\Program Files (x86)\Steam\steamapps\common\CarX Drift Racing Online 2\C2ML\core\C2ML.API.dll')">C:\Program Files (x86)\Steam\steamapps\common\CarX Drift Racing Online 2</CarX2Dir>
+    <CarX2Dir Condition="'$(CarX2Dir)' == '' and Exists('D:\SteamLibrary\steamapps\common\CarX Drift Racing Online 2\C2ML\core\C2ML.API.dll')">D:\SteamLibrary\steamapps\common\CarX Drift Racing Online 2</CarX2Dir>
+    <CarX2Dir Condition="'$(CarX2Dir)' == '' and Exists('E:\SteamLibrary\steamapps\common\CarX Drift Racing Online 2\C2ML\core\C2ML.API.dll')">E:\SteamLibrary\steamapps\common\CarX Drift Racing Online 2</CarX2Dir>
+
+    <C2MLCoreDir Condition="'$(C2MLCoreDir)' == '' and '$(CarX2Dir)' != ''">$(CarX2Dir)\C2ML\core</C2MLCoreDir>
+    <C2MLCoreDir Condition="'$(C2MLCoreDir)' == ''">$(MSBuildThisFileDirectory)libs</C2MLCoreDir>
+
+    <UnityManagedDir Condition="'$(UnityManagedDir)' == '' and '$(CarX2Dir)' != '' and Exists('$(CarX2Dir)\C2ML\cache\unity-libs\UnityEngine.CoreModule.dll')">$(CarX2Dir)\C2ML\cache\unity-libs</UnityManagedDir>
+    <UnityManagedDir Condition="'$(UnityManagedDir)' == '' and Exists('C:\Program Files\Unity\Hub\Editor\6000.3.28f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll')">C:\Program Files\Unity\Hub\Editor\6000.3.28f1\Editor\Data\Managed\UnityEngine</UnityManagedDir>
+    <UnityManagedDir Condition="'$(UnityManagedDir)' == ''">$(MSBuildThisFileDirectory)libs</UnityManagedDir>
+  </PropertyGroup>
+</Project>

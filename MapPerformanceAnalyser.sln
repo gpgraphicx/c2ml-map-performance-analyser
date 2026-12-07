@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapPerformanceAnalyser.Core", "src\MapPerformanceAnalyser.Core\MapPerformanceAnalyser.Core.csproj", "{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapPerformanceAnalyser.Mod", "src\MapPerformanceAnalyser.Mod\MapPerformanceAnalyser.Mod.csproj", "{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MapPerformanceAnalyser.Tests", "tests\MapPerformanceAnalyser.Tests\MapPerformanceAnalyser.Tests.csproj", "{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Debug|x64.Build.0 = Debug|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Debug|x86.Build.0 = Debug|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Release|x64.ActiveCfg = Release|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Release|x64.Build.0 = Release|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Release|x86.ActiveCfg = Release|Any CPU
+		{B89BCE48-3789-42F5-B5A7-CE33CB1CDBBE}.Release|x86.Build.0 = Release|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Debug|x64.Build.0 = Debug|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Debug|x86.Build.0 = Debug|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Release|x64.ActiveCfg = Release|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Release|x64.Build.0 = Release|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Release|x86.ActiveCfg = Release|Any CPU
+		{C9EE4E4C-7C63-49BB-BECF-877D1D6D56E7}.Release|x86.Build.0 = Release|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Debug|x64.Build.0 = Debug|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Debug|x86.Build.0 = Debug|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Release|x64.ActiveCfg = Release|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Release|x64.Build.0 = Release|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Release|x86.ActiveCfg = Release|Any CPU
+		{FCEDBF9D-F69A-4ECF-8D7A-2D54C74CCAF2}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

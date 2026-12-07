@@ -1,0 +1,28 @@
+name: CI Build & Test
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 9
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            6.0.x
+            9.0.x
+
+      - name: Build Core Library
+        run: dotnet build src/MapPerformanceAnalyser.Core/MapPerformanceAnalyser.Core.csproj -c Release
+
+      - name: Run Unit Tests
+        run: dotnet run --project tests/MapPerformanceAnalyser.Tests/MapPerformanceAnalyser.Tests.csproj -c Release

@@ -1,0 +1,28 @@
+# .NET / Build outputs
+bin/
+obj/
+out/
+dist/
+*.user
+*.suo
+*.cache
+*.log
+.vs/
+.vscode/
+.idea/
+
+# Proprietary / Game SDK DLLs (never commit game or loader binaries)
+libs/
+*.c2m
+
+# Generated reports & test artifacts
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.html
+!docs/**/*.html
+
+# OS files
+.DS_Store
+Thumbs.db
