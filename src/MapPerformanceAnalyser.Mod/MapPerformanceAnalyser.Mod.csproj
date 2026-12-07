@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>C2ML.MapPerformanceAnalyser</AssemblyName>
+    <RootNamespace>MapPerformanceAnalyser.Mod</RootNamespace>
+    <Description>In-game Map Performance Analyser mod for CarX Drift Racing Online 2 (C2ML).</Description>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <!--
+    Compile Core directly into the single mod DLL so the output is 100% self-contained
+    for C2ML /dev publishing (single DLL -> encrypted .c2m) with zero external runtime dependencies.
+  -->
+  <ItemGroup>
+    <Compile Include="..\MapPerformanceAnalyser.Core\**\*.cs"
+             Exclude="..\MapPerformanceAnalyser.Core\obj\**;..\MapPerformanceAnalyser.Core\bin\**"
+             LinkBase="Core" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\icon.png" LogicalName="C2ML.MapPerformanceAnalyser.icon.png" />
+  </ItemGroup>
+
+  <!-- C2ML & HarmonyX references (provided by loader at runtime, Private=false) -->
+  <ItemGroup>
+    <Reference Include="C2ML.API">
+      <HintPath>$(C2MLCoreDir)\C2ML.API.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(C2MLCoreDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Unity Engine references from CarX DRO2 installation (Private=false) -->
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>$(UnityManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(UnityManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(UnityManagedDir)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>$(UnityManagedDir)\UnityEngine.TerrainModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule" Condition="Exists('$(UnityManagedDir)\UnityEngine.TerrainPhysicsModule.dll')">
+      <HintPath>$(UnityManagedDir)\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(UnityManagedDir)\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(UnityManagedDir)\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>MapPerformanceAnalyser.Core</AssemblyName>
+    <RootNamespace>MapPerformanceAnalyser.Core</RootNamespace>
+    <Description>Platform-independent map performance grading, frame-time telemetry, hotspot recording, and report export engine for CarX Drift Racing Online 2.</Description>
+  </PropertyGroup>
+
+</Project>
