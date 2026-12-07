@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <AssemblyName>MapPerformanceAnalyser.Tests</AssemblyName>
+    <RootNamespace>MapPerformanceAnalyser.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MapPerformanceAnalyser.Core\MapPerformanceAnalyser.Core.csproj" />
+  </ItemGroup>
+
+</Project>
